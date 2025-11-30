@@ -1,0 +1,42 @@
+=> What is SQL Alchemy ?
+1. SQL Alchemy is basically an ORM.
+2. It allows us to write python code for connecting with databasr and also performing,
+CRUD operations on the datasbase.
+
+=> What is sqlite ?
+1. It is an database engine which allows us to write SQL code into the database
+
+```````````````````````````````````````` SQL Queries `````````````````````````````````````````
+
+=> Fetching the data:
+1. SELECT * from todos
+2. SELECT title from todos
+3. SELECT title, description from todos
+4. SELECT * from todos where priority = 5
+5. SELECT * from todos where title = "feed dog"
+
+=> Inserting the data:
+1. INSERT INTO todos(ID, title, description, priority) Values(1, "DevOps", "hello world", 3)
+
+=> updating the data:
+1. UPDATE todos SET complete = TRUE where id = 1
+2. UPDATE todos SET priority = 3 where id = 2
+
+=> Deleting the data:
+1. DELETE from todos where id = 3 ( safe to delete because we are deleting by ID )
+2. DELETE from todos where complete = true ( risky becuase may end up clearing entire database )
+
+=> Making indexes on the column:
+Question: CREATE INDEX INDEX_NAME on table_name (column_name)
+Answer: CREATE INDEX idx on users (id)
+
+````````````````````````````````````````` sqlite commands ````````````````````````````````````
+
+1 .schema shows us the created tables and indexes if any 
+2 CRUD operations queries remain similar to how we do in MySQL
+3 .mode column => adds colum name and give extra spacing between them
+4 .mode table => adds a dashed table around all the data and displays in a tabular format
+5 .mode box => adds a box around the data 
+6 .mode markdown adds dashed line vertically and horizontally 
+7 you have to delete the entire db file and run the main again if you did any change to the models.py file 
+
